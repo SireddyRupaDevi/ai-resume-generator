@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: Arial; padding: 25px; }
+    h1 { text-align: center; }
+    h2 { border-bottom: 1px solid #000; }
+    p { font-size: 13px; }
+  </style>
+</head>
+<body>
+
+<h1><%= data.name %></h1>
+<p style="text-align:center">
+  <%= data.email %> | <%= data.phone %>
+</p>
+
+<h2>PROFESSIONAL SUMMARY</h2>
+<p><%= data.summary %></p>
+
+<h2>SKILLS</h2>
+<p><%= data.skills %></p>
+
+<h2>EDUCATION</h2>
+<p><%= data.education %></p>
+
+<h2>INTERNSHIPS / EXPERIENCE</h2>
+<p><%= data.experience %></p>
+
+<% if (data.pages === "2") { %>
+<div style="page-break-before: always;"></div>
+<% } %>
+
+<h2>PROJECTS</h2>
+<p><%= data.projects %></p>
+
+<h2>CERTIFICATIONS</h2>
+<p><%= data.certifications %></p>
+
+</body>
+</html>

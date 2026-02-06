@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Preview</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Resume Preview</h2>
+  <p><strong>ATS Score:</strong> <%= score %>/100</p>
+
+  <form action="/generate" method="POST">
+    <% for (let key in data) { %>
+      <textarea name="<%= key %>"><%= data[key] %></textarea>
+    <% } %>
+    <button>Generate PDF</button>
+  </form>
+</div>
+</body>
+</html>

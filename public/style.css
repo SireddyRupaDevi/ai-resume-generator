@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.container {
+  width: 420px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  margin-top: 40px;
+  border-radius: 8px;
+}
+
+input, textarea, select, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+button {
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

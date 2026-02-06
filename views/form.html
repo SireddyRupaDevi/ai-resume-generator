@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Resume Generator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+  <h1>AI Resume Generator</h1>
+
+  <form action="/preview" method="POST">
+    <input name="name" placeholder="Full Name" required>
+    <input name="email" placeholder="Email" required>
+    <input name="phone" placeholder="Phone" required>
+
+    <textarea name="summary" placeholder="Professional Summary"></textarea>
+    <textarea name="skills" placeholder="Technical Skills"></textarea>
+    <textarea name="education" placeholder="Education"></textarea>
+    <textarea name="experience" placeholder="Internships / Experience"></textarea>
+    <textarea name="projects" placeholder="Projects"></textarea>
+    <textarea name="certifications" placeholder="Certifications"></textarea>
+
+    <label>Pages:</label>
+    <select name="pages">
+      <option value="1">1 Page</option>
+      <option value="2">2 Pages</option>
+    </select>
+
+    <button type="submit">Preview Resume</button>
+  </form>
+</div>
+</body>
+</html>
